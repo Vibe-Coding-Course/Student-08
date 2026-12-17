@@ -1,0 +1,33 @@
+body{margin:0;background:var(--bg,#fbf6ee);color:#2a1a14;font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--redtext);outline-offset:2px}
+.nav{background:none;border:0;padding:8px 0;font-size:15px;font-weight:500;color:var(--ink)}
+.nav:hover{color:var(--redtext)}
+.h{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+[data-theme="light"],[data-theme="dark"]{}
+[data-theme="light"]{--bg:#fbf6ee;--bg2:#f3eadc;--tint:#f9dcdc;--ink:#2a1a14;--muted:#6b5a50;--line:#e2d5c3;--line2:#c9b8aa;--redtext:#7a0f18;color-scheme:light}
+[data-theme="dark"]{--bg:#1c1210;--bg2:#2a1b18;--tint:#3a1a1f;--ink:#f6ece0;--muted:#c9b8aa;--line:#3d2c27;--line2:#5a463f;--redtext:#ff7d86;color-scheme:dark}
+input,select,textarea{background:var(--bg);color:var(--ink)}
+[dir="rtl"],[dir="rtl"] *{letter-spacing:0!important}
+[dir="rtl"]{font-family:"IBM Plex Sans Arabic",Tahoma,"Helvetica Neue",Arial,sans-serif}
+[dir="rtl"] .h{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:600}
+@media (max-width:760px){
+section,header,footer{padding-left:16px!important;padding-right:16px!important}
+[style*="padding:0 48px"],[style*="padding:16px 48px"]{padding-left:16px!important;padding-right:16px!important}
+article button[style*="border-radius:999px"][style*="min-height:40px"]{padding:0 10px!important;white-space:nowrap}
+header img{height:60px!important}
+header nav{flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;gap:0 22px!important}
+[style*="grid-template-columns"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:20px 14px!important}
+[style*="minmax(0,2fr)"]{grid-template-columns:1fr!important}
+[style*="min-height:460px"]{flex-direction:column!important;min-height:0!important}
+[style*="min-height:460px"]>div{flex:1 1 auto!important;padding:28px 24px 8px!important}
+[style*="min-height:460px"]>div+div{padding:0 16px 20px!important}
+.h{font-size:30px!important;line-height:34px!important}
+h1.h{font-size:38px!important;line-height:42px!important}
+[style*="font-size:68px"]{font-size:46px!important;line-height:48px!important}
+[style*="flex:1 1 420px"],[style*="flex:1 1 520px"],[style*="flex:1 1 360px"]{flex-basis:100%!important}
+[style*="padding:48px"]{padding:24px!important}
+table{font-size:14px!important}
+}
